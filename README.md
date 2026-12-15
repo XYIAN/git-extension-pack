@@ -1,22 +1,38 @@
-# Basic Git Extension Pack From XYIAN Software(FREE)
+# Git Extension Pack from XYIAN Software
 
+A free extension pack for Visual Studio Code that installs a set of Git tools in one step.
 
+[Marketplace listing](https://marketplace.visualstudio.com/items?itemName=XYIAN.git-xys)
 
+## Install
 
-## Contributors ✨
+```sh
+code --install-extension XYIAN.git-xys
+```
 
-<!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
-<!-- prettier-ignore-start -->
-<!-- markdownlint-disable -->
+Or search for "Git Extension Pack from XYIAN Software" in the Extensions view.
+
+## Bundled extensions
+
+The list below mirrors the `extensionPack` field in [`package.json`](package.json).
+
+| Extension ID | Name | Purpose |
+| --- | --- | --- |
+| [`GitHub.vscode-pull-request-github`](https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-pull-request-github) | GitHub Pull Requests | Pull request and issue provider for GitHub |
+| [`mhutchie.git-graph`](https://marketplace.visualstudio.com/items?itemName=mhutchie.git-graph) | Git Graph | View a graph of your repository and run Git actions from it |
+| [`donjayamanne.githistory`](https://marketplace.visualstudio.com/items?itemName=donjayamanne.githistory) | Git History | View the git log, file history, and compare branches or commits |
+| [`howardzuo.vscode-git-tags`](https://marketplace.visualstudio.com/items?itemName=howardzuo.vscode-git-tags) | Git Tags | Quickly manage tags for a Git repository |
+| [`GitHub.remotehub`](https://marketplace.visualstudio.com/items?itemName=GitHub.remotehub) | GitHub Repositories | Browse and edit any GitHub repository remotely |
+| [`eamodio.gitlens`](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens) | GitLens | Git blame annotations, code authorship and repository insights |
+
+## Contributors
+
 <table>
   <tr>
-    <td align="center"><a href=https://www.linkedin.com/in/kxdilbeck/><img src=https://media.licdn.com/dms/image/C5603AQE80kHro8-3dA/profile-displayphoto-shrink_100_100/0/1636953516875?e=1705536000&v=beta&t=V7DotdQ6n1Ym1_HnoSnrnDMfoNzfHSAhFNEx6dTX0RE width="100px;" alt="B2D1"/><br /><sub><b>Kyle Dilbeck</b></sub></a><br /><a href=https://github.com/XYIAN/yamaha-extensionPack/issues title="Developer">⚡</a></td>
-   
-    
+    <td align="center"><a href="https://github.com/XYIAN"><img src="https://github.com/XYIAN.png?size=100" width="100px" alt="Kyle Dilbeck"/><br /><sub><b>Kyle Dilbeck</b></sub></a><br /><a href="https://github.com/XYIAN/git-extension-pack/issues" title="Developer">⚡</a></td>
+  </tr>
 </table>
-<!-- markdownlint-enable -->
-<!-- prettier-ignore-end -->
-<!-- ALL-CONTRIBUTORS-LIST:END -->
 
-## Thank you!
+## License
 
+See [LICENSE.MD](LICENSE.MD).
